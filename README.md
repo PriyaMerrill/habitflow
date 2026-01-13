@@ -42,8 +42,6 @@ I like habit trackers, but I stick with them longer when I can keep my habits pr
 - [ ] V1 (groups + activity feed)
 - [ ] V2 (real-time)
 
-## Design
-![Design sketch](designSketch.png)
 
 ## Local development (future)
 Instructions will go here once the app is scaffolded.
